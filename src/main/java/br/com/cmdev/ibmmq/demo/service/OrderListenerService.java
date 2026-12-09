@@ -11,7 +11,7 @@ public class OrderListenerService {
 
     private static final Logger log = LoggerFactory.getLogger(OrderListenerService.class);
 
-    @JmsListener(destination = "${ibm.mq.queue-name}")
+    //@JmsListener(destination = "${ibm.mq.queue-name}")
     public void receive(Order order) {
         log.info("Received order from IBM MQ: {}", order);
     }
